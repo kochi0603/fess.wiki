@@ -14,6 +14,10 @@ cd elasticsearch-6.5.4
  wget https://artifacts.elastic.co/downloads/elasticsearch-plugins/analysis-kuromoji/analysis-kuromoji-6.5.4.zip
  sudo ./bin/elasticsearch-plugin install file:///home/chemoinfo/elasticsearch-6.5.4/analysis-kuromoji-6.5.4.zip
 
+./bin/elasticsearch
+で起動して、別端末から、
+curl -XGET 'localhost:9200/?pretty'
+
 
  wget http://central.maven.org/maven2/org/codelibs/elasticsearch-analysis-fess/6.5.0/elasticsearch-analysis-fess-6.5.0.zip
  wget http://central.maven.org/maven2/org/codelibs/elasticsearch-analysis-extension/6.5.0/elasticsearch-analysis-extension-6.5.0.zip
